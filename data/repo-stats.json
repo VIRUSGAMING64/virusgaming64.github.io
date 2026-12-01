@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T03:41:33.922905Z",
+  "last_updated": "2026-12-01T11:11:31.204785Z",
   "total_repositories": 14,
   "overall_languages": {
     "Python": 40.32,
@@ -8,7 +8,7 @@
     "CSS": 9.17,
     "C#": 7.14,
     "Assembly": 4.62,
-    "JavaScript": 4.28,
+    "JavaScript": 4.27,
     "SCSS": 2.49,
     "TypeScript": 0.79,
     "Java": 0.77,
@@ -184,14 +184,14 @@
       "full_name": "VIRUSGAMING64/pydwarfs",
       "description": null,
       "url": "https://github.com/VIRUSGAMING64/pydwarfs",
-      "size_kb": 293,
-      "size_formatted": "293 KB",
+      "size_kb": 313,
+      "size_formatted": "313 KB",
       "languages": {
-        "Python": 68.55,
-        "TypeScript": 11.09,
-        "JavaScript": 10.96,
-        "TeX": 5.61,
-        "HTML": 3.03,
+        "Python": 68.6,
+        "TypeScript": 11.07,
+        "JavaScript": 10.94,
+        "TeX": 5.6,
+        "HTML": 3.02,
         "CSS": 0.67,
         "Shell": 0.09
       },
@@ -247,8 +247,8 @@
       "full_name": "VIRUSGAMING64/virusgaming64.github.io",
       "description": null,
       "url": "https://github.com/VIRUSGAMING64/virusgaming64.github.io",
-      "size_kb": 419,
-      "size_formatted": "419 KB",
+      "size_kb": 420,
+      "size_formatted": "420 KB",
       "languages": {
         "CSS": 51.26,
         "JavaScript": 40.06,
